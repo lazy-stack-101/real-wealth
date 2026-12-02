@@ -1,9 +1,21 @@
 {
-  "asof": "Dec 2026",
-  "inflation": 9.7,
-  "inflation_source": "Pakistan Bureau of Statistics, Nov 2026",
-  "inflation_source_ur": "ادارہ شماریات، نومبر 2026",
-  "kse100": 21,
-  "kse100_source": "20-year average including dividends, Arif Habib, Dec 2025",
-  "kse100_source_ur": "20 سالہ اوسط بشمول ڈیویڈنڈ، عارف حبیب، دسمبر 2025"
+ "asof": "Dec 2026",
+ "inflation": 9.7,
+ "inflation_source": "Pakistan Bureau of Statistics, Nov 2026",
+ "inflation_source_ur": "ادارہ شماریات، نومبر 2026",
+ "kse100": 21,
+ "kse100_source": "20-year average including dividends, Arif Habib, Dec 2025",
+ "kse100_source_ur": "20 سالہ اوسط بشمول ڈیویڈنڈ، عارف حبیب، دسمبر 2025",
+ "returns": {
+  "bank": 10.8,
+  "realestate": 11.3,
+  "bonds": 12.6,
+  "pension": 12.0,
+  "gold": 15,
+  "stocks": 21,
+  "low": 10.0,
+  "high": 16.0
+ },
+ "returns_source": "Long-term averages: Arif Habib, Topline, SBP, National Savings, MUFAP, Profit. Real estate, gold and high-risk funds are estimates.",
+ "returns_source_ur": "طویل مدتی اوسط: عارف حبیب، ٹاپ لائن، اسٹیٹ بینک، نیشنل سیونگز، میوفیپ، پرافٹ۔ جائیداد، سونا اور زیادہ رسک فنڈز اندازے ہیں۔"
 }
